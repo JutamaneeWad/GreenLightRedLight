@@ -14,19 +14,19 @@ public class Player : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Input.GetKey(KeyCode.W)) && rb.linearVelocity.magnitude < max_velo);
+        if (Input.GetKey(KeyCode.W) && rb.linearVelocity.magnitude < max_velo)
         {
-            rb.AddForce(new Vector2(0,1) * thrust);
+            rb.AddForce(new Vector2(0, 1) * thrust);
         }
-        if (Input.GetKey(KeyCode.S))
+        if (Input.GetKey(KeyCode.S) && rb.linearVelocity.magnitude < max_velo)
         {
             rb.AddForce(new Vector2(0, -1) * thrust);
         }
-        if (Input.GetKey(KeyCode.A))
+        if (Input.GetKey(KeyCode.A) && rb.linearVelocity.magnitude < max_velo)
         {
             rb.AddForce(new Vector2(-1, 0) * thrust);
         }
-        if (Input.GetKey(KeyCode.D))
+        if (Input.GetKey(KeyCode.D) && rb.linearVelocity.magnitude < max_velo)
         {
             rb.AddForce(new Vector2(1, 0) * thrust);
         }
