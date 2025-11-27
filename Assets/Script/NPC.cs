@@ -35,4 +35,19 @@ public class NPC : MonoBehaviour
 
         }
     }
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            Debug.Log(other.attachedRigidbody.linearVelocity.magnitude);
+            if (other.attachedRigidbody.linearVelocity.magnitude != 1f)
+            {
+                //Debug.Log("Take Damage");
+                if(hasLineOfSight)
+                {
+                    Destroy(other.gameObject);
+                }
+            }
+        }
+    }
 }

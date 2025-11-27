@@ -4,7 +4,7 @@ public class Player : MonoBehaviour
 {
     Rigidbody2D rb;
     public int thrust;
-    public float max_velo = 50;
+    public float max_velo = 20;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -31,4 +31,14 @@ public class Player : MonoBehaviour
             rb.AddForce(new Vector2(1, 0) * thrust);
         }
     }
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        if (other.tag == "Human")
+        {
+
+        }
+        Debug.Log("I collided with" + other);
+    }
+
+
 }
